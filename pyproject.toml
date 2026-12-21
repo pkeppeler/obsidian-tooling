@@ -18,6 +18,11 @@ dev = ["pyright", "pytest", "pytest-cov", "ruff"]
 typeCheckingMode = "strict"
 exclude = ["local/vault", ".venv"]
 
+[tool.uv]
+exclude-newer = "7 days"
+no-build = true
+required-version = ">=0.13"
+
 [tool.ruff]
 line-length = 100
 extend-exclude = ["local/vault"]
